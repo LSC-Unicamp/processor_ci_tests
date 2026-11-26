@@ -24,3 +24,14 @@ Bounded RV64IMA LR/SC and one-, two-, and three-AMO profiles, RV32I/RV64I
 `mscratch`/`mepc` CSR tests, and filtered RV32IMC_Zbb arithmetic now pass
 software validation. Multi-hart A, trap/MMU behavior, V generation, and
 other specialized Z profiles remain open in the [integration checklist](riscv-dv-checklist.md).
+
+# Configuration consolidation alignment (2026-11 audit)
+
+The riscv-dv corpus and software/core replay milestones above remain the priority. These tasks add explicit effective-job and result contracts; they do not turn ISA claims into test qualification.
+
+| ID / priority | Motivation, owner and groups | Dependencies; input → output | Acceptance and representative cases | Earlier objective |
+|---|---|---|---|---|
+| TEST-01 / P2 | ProcessorCI Tests owns reusable workload/profile result references; RV-Bench owns release selection. | CFG-01 profile/effective-job contract and WRAP-01/NTV-01 where execution needs them; core variant + riscv-dv package → versioned test report. | Preserve exact seed, generator/compiler/reference versions, ISA and memory assumptions, core revision and effective-job digest; `CV32E40S`, `Ibex`, RV64 CVA6 and RV32E targets remain separate qualification cases. | Extends the existing ordered corpus and package validation work. |
+| TEST-02 / P2 | Tests records supported, unsupported and inconclusive workload/core combinations rather than inferring from `march`. | TEST-01, INSP-01 operational ISA evidence; candidate profile → qualification evidence. | Multi-extension, F/D, A, trap/MMU and vector cases retain the current package/core replay distinctions; no software-only pass is reported as RTL evidence. | Clarifies the existing profile validation claims. |
+
+Cross-tool dependencies and report contracts are in `RV-Bench/docs/audits/configuration-consolidation/`.
