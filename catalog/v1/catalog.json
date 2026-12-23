@@ -1,0 +1,1553 @@
+{
+  "schema_version": 1,
+  "catalog_id": "processorci-tests-finite-v1",
+  "scope": "checked packages committed in this repository; target compatibility and DUT execution are separate decisions",
+  "producers": {
+    "act4": {
+      "upstream_revision": "6e8a45123f14cebfb3df151a0e7b849b4389b33b",
+      "config": "third_party_repositories/riscv-arch-test/config/sail/sail-rv32-max/test_config.yaml",
+      "config_sha256": "f5a18703a12b667a1c66c0c28bb22f9e109fd70f3195a5c0b5f4e644251fdea2",
+      "selected_extensions": [
+        "I",
+        "M"
+      ],
+      "sample": "sail-rv32-max",
+      "counts": {
+        "I": 39,
+        "M": 8
+      },
+      "reference_check": "47 Sail executions and 47 host checks"
+    },
+    "riscv-dv": {
+      "upstream_revision": "f557b89ed6881a20515481a2585e9d004cd9642b",
+      "saved_manifest_count": 2,
+      "reference_check": "Spike validation recorded by each pinned package and saved companion hashes verified"
+    }
+  },
+  "packages": [
+    {
+      "id": "act4/I-add-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-add-00.json",
+      "sha256": "14e471e97a9857d924b0756deecb7bec477b5d28f4843c2e06644f20796c9ee2",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516416
+          },
+          {
+            "start": 2147516416,
+            "end": 2147622528
+          },
+          {
+            "start": 2147753984,
+            "end": 2147757216
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147622512,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-addi-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-addi-00.json",
+      "sha256": "d48f8b3bdcd3a26512b815dadfda3f2815cfcf26fdd4295b6628222b76149dad",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147512320
+          },
+          {
+            "start": 2147516416,
+            "end": 2147622432
+          },
+          {
+            "start": 2147753984,
+            "end": 2147757216
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147622416,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-and-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-and-00.json",
+      "sha256": "5d69d5e840b65329fa5f2fe97ea9f4d5e5a9de3ce370888d8314a30b8560f752",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-andi-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-andi-00.json",
+      "sha256": "6a21aac7c600fc3377c02ea870bc8b31431e50fc03f774e9a224c5d6b60e69dd",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147512320
+          },
+          {
+            "start": 2147516416,
+            "end": 2147622432
+          },
+          {
+            "start": 2147753984,
+            "end": 2147757216
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147622416,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-auipc-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-auipc-00.json",
+      "sha256": "b971fbff4430f35c3ec23bde91ff24c0fb60ad3d349f15f97038591718b85964",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147500672
+          },
+          {
+            "start": 2147516416,
+            "end": 2147596608
+          },
+          {
+            "start": 2147729408,
+            "end": 2147732640
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147596592,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-beq-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-beq-00.json",
+      "sha256": "8a0b175f0eff74ed697fa4f7e9705c6fe482e0aaeaa3c326bf4dad06d9511151",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147540992
+          },
+          {
+            "start": 2147549184,
+            "end": 2147647168
+          },
+          {
+            "start": 2147778560,
+            "end": 2147781792
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147647152,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-bge-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-bge-00.json",
+      "sha256": "90b81124c35155fa9dfb50393051dfa03459eb7ceabb71c7de23499cff7ec92b",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147540992
+          },
+          {
+            "start": 2147549184,
+            "end": 2147647168
+          },
+          {
+            "start": 2147778560,
+            "end": 2147781792
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147647152,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-bgeu-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-bgeu-00.json",
+      "sha256": "a06e8f62178280a54b7550d8ae1bea9d6032fedd30ec2ae4f3bd6be458a30beb",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147540992
+          },
+          {
+            "start": 2147549184,
+            "end": 2147647168
+          },
+          {
+            "start": 2147778560,
+            "end": 2147781792
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147647152,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-blt-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-blt-00.json",
+      "sha256": "16dcc0d73f26f60051b7063dd05574e300c8a15faa9c46a2f55957eff939a930",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147540992
+          },
+          {
+            "start": 2147549184,
+            "end": 2147647168
+          },
+          {
+            "start": 2147778560,
+            "end": 2147781792
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147647152,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-bltu-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-bltu-00.json",
+      "sha256": "77ca51e1e258c31cd50b9bcdc2922e5f2a437efd7b3f7fcadb895870f1343edd",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147540992
+          },
+          {
+            "start": 2147549184,
+            "end": 2147647168
+          },
+          {
+            "start": 2147778560,
+            "end": 2147781792
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147647152,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-bne-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-bne-00.json",
+      "sha256": "2df870a776ce4a2896896b206f4012d1ec265b75937829bcb5f169b05bc1e5ca",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147540992
+          },
+          {
+            "start": 2147549184,
+            "end": 2147647168
+          },
+          {
+            "start": 2147778560,
+            "end": 2147781792
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147647152,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-fence-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-fence-00.json",
+      "sha256": "a95a689f4243772779ffd011179bdc94ce21a74e54fb266f7cbcb00ec5e4582c",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147499008
+          },
+          {
+            "start": 2147500032,
+            "end": 2147575904
+          },
+          {
+            "start": 2147708928,
+            "end": 2147712160
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147575888,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-jal-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-jal-00.json",
+      "sha256": "bd840d9db9f5bd1afa74293747292cef71531c5cc09b34f5a88f2bc6f1a9d8e7",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147614720
+          },
+          {
+            "start": 2147614720,
+            "end": 2147695120
+          },
+          {
+            "start": 2147827712,
+            "end": 2147830944
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147695104,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-jalr-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-jalr-00.json",
+      "sha256": "f7a8890730a0f75cde1752b57839ea75a491cf1a054a467f8fa2ae0bfec9bed5",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147514240
+          },
+          {
+            "start": 2147516416,
+            "end": 2147601424
+          },
+          {
+            "start": 2147733504,
+            "end": 2147736736
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147601408,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-lb-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-lb-00.json",
+      "sha256": "dcc0817eae38c8284b9ae51bf643d58f4b3c26460cc38a21bb24a3024f2946c0",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147504128
+          },
+          {
+            "start": 2147516416,
+            "end": 2147600976
+          },
+          {
+            "start": 2147733504,
+            "end": 2147736736
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147600960,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-lbu-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-lbu-00.json",
+      "sha256": "82043d602f7423f4e21bc17e677c6a976736355f0a9aa9e4a04fa1bb19a0d689",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147504128
+          },
+          {
+            "start": 2147516416,
+            "end": 2147600976
+          },
+          {
+            "start": 2147733504,
+            "end": 2147736736
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147600960,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-lh-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-lh-00.json",
+      "sha256": "c0b672b5079e9b7ee022fb5f2a001d767e09d3c7fa535fbedc4cede4bafab683",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147503744
+          },
+          {
+            "start": 2147516416,
+            "end": 2147600960
+          },
+          {
+            "start": 2147733504,
+            "end": 2147736736
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147600944,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-lhu-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-lhu-00.json",
+      "sha256": "e1185974ddf06e7cbc1bb8c511d151a3c8450b8043110380599965b5e7248eb9",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147503744
+          },
+          {
+            "start": 2147516416,
+            "end": 2147600960
+          },
+          {
+            "start": 2147733504,
+            "end": 2147736736
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147600944,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-lui-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-lui-00.json",
+      "sha256": "a191b774386f37bbd24b39a60d09d22a3792678e776010ef150b3eeffebb0dd8",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147500672
+          },
+          {
+            "start": 2147516416,
+            "end": 2147596608
+          },
+          {
+            "start": 2147729408,
+            "end": 2147732640
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147596592,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-lw-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-lw-00.json",
+      "sha256": "5814924c04adad4b0da58ec7b8c0e0054731248776a0e5e3a7fba352d8fcd17f",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147503552
+          },
+          {
+            "start": 2147516416,
+            "end": 2147596864
+          },
+          {
+            "start": 2147729408,
+            "end": 2147732640
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147596848,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-nop-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-nop-00.json",
+      "sha256": "a5b3f16e4817c9cdc23ceab4ac0cd10ec7b1f3233a5f77b37a3cb898eb8fff9d",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147499008
+          },
+          {
+            "start": 2147500032,
+            "end": 2147575904
+          },
+          {
+            "start": 2147708928,
+            "end": 2147712160
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147575888,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-or-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-or-00.json",
+      "sha256": "ce3463e7a1f932a5987291028c60e7692a5b95fe6e56d1bbab65e4499ecd9ad4",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-ori-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-ori-00.json",
+      "sha256": "ea32f8d5bf1c22a8b782ad7eee01f4a0384f4ffa959dbfc6055a46f15848c198",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147512320
+          },
+          {
+            "start": 2147516416,
+            "end": 2147622432
+          },
+          {
+            "start": 2147753984,
+            "end": 2147757216
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147622416,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-sb-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-sb-00.json",
+      "sha256": "eb81d8524792690f10a8392c63dda2d6048dce039ff95215e0d35051040d72d3",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147504960
+          },
+          {
+            "start": 2147516416,
+            "end": 2147597296
+          },
+          {
+            "start": 2147729408,
+            "end": 2147732640
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147597280,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-sh-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-sh-00.json",
+      "sha256": "111a07a3dd36e11cc33a616a743b4eaed25da30b47df604ecd59df0720242895",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147504640
+          },
+          {
+            "start": 2147516416,
+            "end": 2147597216
+          },
+          {
+            "start": 2147729408,
+            "end": 2147732640
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147597200,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-sll-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-sll-00.json",
+      "sha256": "d9f491419af1bc38039b639f357b7b5ab07a210797055416989590a099460ab8",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516416
+          },
+          {
+            "start": 2147516416,
+            "end": 2147622528
+          },
+          {
+            "start": 2147753984,
+            "end": 2147757216
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147622512,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-slli-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-slli-00.json",
+      "sha256": "a92fc1326884439ca68cc7f6ae144077665c43d5a74d4eb8149015b08cb489d7",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147506240
+          },
+          {
+            "start": 2147516416,
+            "end": 2147605360
+          },
+          {
+            "start": 2147737600,
+            "end": 2147740832
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147605344,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-slt-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-slt-00.json",
+      "sha256": "6f9224a372445081c8a18f01d73e825e29c4fba975f9f8a9bfb07c41fd83ddb4",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516288
+          },
+          {
+            "start": 2147516416,
+            "end": 2147622512
+          },
+          {
+            "start": 2147753984,
+            "end": 2147757216
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147622496,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-slti-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-slti-00.json",
+      "sha256": "e063a28b35dd1c1cbf035f927799ea57f1aaa2177ae16f3cfe44c756e0001b60",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147512256
+          },
+          {
+            "start": 2147516416,
+            "end": 2147622416
+          },
+          {
+            "start": 2147753984,
+            "end": 2147757216
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147622400,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-sltiu-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-sltiu-00.json",
+      "sha256": "43b01646587c64d842917746ca26389fc41b709fe75901d72891a4e2a06cb2fc",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147512256
+          },
+          {
+            "start": 2147516416,
+            "end": 2147622416
+          },
+          {
+            "start": 2147753984,
+            "end": 2147757216
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147622400,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-sltu-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-sltu-00.json",
+      "sha256": "724e6b8b04a3bbafd33ec322afb204d445ca44417fccfa683009ec1fee9d65cd",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516288
+          },
+          {
+            "start": 2147516416,
+            "end": 2147622512
+          },
+          {
+            "start": 2147753984,
+            "end": 2147757216
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147622496,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-sra-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-sra-00.json",
+      "sha256": "66744f9a3b864a67b2893021db3603be2a636863770526ce37a43a0a34ec6e99",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-srai-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-srai-00.json",
+      "sha256": "624b0fb0760bcafd20b51045cb85364cb446d53676792581a05f40a034e754c1",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147506240
+          },
+          {
+            "start": 2147516416,
+            "end": 2147605360
+          },
+          {
+            "start": 2147737600,
+            "end": 2147740832
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147605344,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-srl-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-srl-00.json",
+      "sha256": "39aebdb7de4a23b62797febfb56768246e91e00f65916df295688f8ea5add525",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-srli-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-srli-00.json",
+      "sha256": "b8b4c9c9cf03b862f7f24cb87e7b7b6f99d91a2eec673025200809769e60f775",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147506240
+          },
+          {
+            "start": 2147516416,
+            "end": 2147605360
+          },
+          {
+            "start": 2147737600,
+            "end": 2147740832
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147605344,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-sub-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-sub-00.json",
+      "sha256": "e6aafc3787a29dea262d2ee7e30f3e2297236f20ce2242c0bc5671b485a75bd9",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-sw-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-sw-00.json",
+      "sha256": "1c118d500f6b7b4f073f58940fef1fc85f98f2ac30c60017e1927dd11a91396d",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147504512
+          },
+          {
+            "start": 2147516416,
+            "end": 2147597184
+          },
+          {
+            "start": 2147729408,
+            "end": 2147732640
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147597168,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-xor-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-xor-00.json",
+      "sha256": "1f759ff0e455cdbfaf846fbaf8bb9a7afd485b54af66d4e500b572111316ecd9",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/I-xori-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/I-xori-00.json",
+      "sha256": "6200d8565069760800d0d7a03ab1b7850fd08e319df060c29895f00217db7652",
+      "isa": "rv32i",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147512320
+          },
+          {
+            "start": 2147516416,
+            "end": 2147622432
+          },
+          {
+            "start": 2147753984,
+            "end": 2147757216
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147622416,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/M-div-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/M-div-00.json",
+      "sha256": "36838b99f79f4021a7d040e552e92aa5203a6425a3bf58c1435c94b5eaa53540",
+      "isa": "rv32im",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/M-divu-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/M-divu-00.json",
+      "sha256": "20398055438c87fb608fc576b1ed52930d79b65a7ae251f3735478d6b840bf9d",
+      "isa": "rv32im",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/M-mul-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/M-mul-00.json",
+      "sha256": "a7d0c158cc05baa24e94651fc035b8f54d224c88458a452813a16e40299c85b5",
+      "isa": "rv32im",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/M-mulh-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/M-mulh-00.json",
+      "sha256": "a731fe8a4b7c048b5d5be681a3ddc037502c17fc41be73cc6c7655abedd6b021",
+      "isa": "rv32im",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/M-mulhsu-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/M-mulhsu-00.json",
+      "sha256": "741692480bf4766dc17599f2c6fd74d54f08763aab705ec043535b6c7e111866",
+      "isa": "rv32im",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/M-mulhu-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/M-mulhu-00.json",
+      "sha256": "af0ebadfde7e50e30aa045cdc1757315bde14a0c9db869c74cb21a72ae99ed04",
+      "isa": "rv32im",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/M-rem-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/M-rem-00.json",
+      "sha256": "1792fd10c5ed3b7736f7ba715928ac466696a4635f294bf225df60b7ab7026ed",
+      "isa": "rv32im",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516480
+          },
+          {
+            "start": 2147532800,
+            "end": 2147638912
+          },
+          {
+            "start": 2147770368,
+            "end": 2147773600
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147638896,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "act4/M-remu-00",
+      "source": "ACT4",
+      "path": "catalog/v1/packages/act4-rv32im/M-remu-00.json",
+      "sha256": "a312b1359fd6a4590023aefbc0e46487b07ce6bd9df19dac4230337724f87f2e",
+      "isa": "rv32im",
+      "reference_status": "sail_host_checked",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 2147483648,
+        "load_ranges": [
+          {
+            "start": 2147483648,
+            "end": 2147516416
+          },
+          {
+            "start": 2147516416,
+            "end": 2147622528
+          },
+          {
+            "start": 2147753984,
+            "end": 2147757216
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 2147622512,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      }
+    },
+    {
+      "id": "riscv-dv/riscv_arithmetic_basic_test-rv32i-9700",
+      "source": "riscv-dv",
+      "path": "examples/riscv-dv/ibex-rv32i-seed9700/manifest.json",
+      "sha256": "1416ad3fda95b6943f628d22078819bc1547305e3e19f264771c4452fe22a2c9",
+      "isa": "rv32i_zicsr_zifencei",
+      "reference_status": "spike_reference_validated",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 128,
+        "load_ranges": [
+          {
+            "start": 128,
+            "end": 904
+          },
+          {
+            "start": 4096,
+            "end": 24168
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 4096,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      },
+      "core_requirements": {
+        "machine_mode": true,
+        "zicsr": true,
+        "zifencei": true,
+        "reset_pc": 128,
+        "misaligned_load_store": false
+      }
+    },
+    {
+      "id": "riscv-dv/riscv_arithmetic_basic_test-rv32i-5000",
+      "source": "riscv-dv",
+      "path": "examples/riscv-dv/rv32i-arithmetic-seed5000/manifest.json",
+      "sha256": "1c09e273ce8b7deb54aae6eae809809f8a50fe4ad9e225cee19ff4a2e4d69ef3",
+      "isa": "rv32i_zicsr_zifencei",
+      "reference_status": "spike_reference_validated",
+      "hardware_execution": "pending",
+      "target": {
+        "reset_pc": 0,
+        "load_ranges": [
+          {
+            "start": 0,
+            "end": 720
+          },
+          {
+            "start": 4096,
+            "end": 24168
+          }
+        ],
+        "image_loading": "sparse_load_segments",
+        "tohost_address": 4096,
+        "tohost_pass_value": 1,
+        "completion": "tohost_write",
+        "max_cycles": 100000
+      },
+      "core_requirements": {
+        "machine_mode": true,
+        "zicsr": true,
+        "zifencei": true,
+        "misaligned_load_store": false
+      }
+    }
+  ]
+}
